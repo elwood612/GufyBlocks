@@ -51,13 +51,23 @@ public class GufyStormEcho extends Item
             GufyUtil.execute("weather thunder 6000", serverLevel, position, player);
             level.getServer().getPlayerList().broadcastSystemMessage(Component.translatable("message.gufyblocks.server_thunder"), true);
 
-            LightningBolt lightning = EntityTypes.LIGHTNING_BOLT.create(serverLevel, EntitySpawnReason.COMMAND);
-            if (lightning != null) {
-                lightning.moveOrInterpolateTo(PositionPath.of(player.position()));
-                serverLevel.addFreshEntity(lightning);
-            }
+            level.explode(null, // no entity source
+                    position.getX() + 0.5,
+                    position.getY() + 2,
+                    position.getZ() + 0.5,
+                    0.8f,
+                    false,
+                    Level.ExplosionInteraction.NONE
+            );
+
+//            LightningBolt lightning = EntityTypes.LIGHTNING_BOLT.create(serverLevel, EntitySpawnReason.COMMAND);
+//            if (lightning != null) {
+//                lightning.moveOrInterpolateTo(PositionPath.of(player.position()));
+//                serverLevel.addFreshEntity(lightning);
+//            }
 
             level.playSound((Player) null, position, SoundEvents.DRAGON_FIREBALL_EXPLODE, SoundSource.NEUTRAL);
+            level.playSound((Player) null, position, SoundEvents.LIGHTNING_BOLT_THUNDER, SoundSource.NEUTRAL);
 
             return InteractionResult.SUCCESS;
         } else {
