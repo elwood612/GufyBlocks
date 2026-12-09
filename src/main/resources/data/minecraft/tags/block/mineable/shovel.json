@@ -1,6 +1,10 @@
 { 
   "replace": false, 
   "values": [ 
+    "gufyblocks:snow_bricks_verticalslab", 
+    "gufyblocks:snow_bricks_hopper", 
+    "gufyblocks:snow_bricks_post", 
+ 
     "gufyblocks:snow_stairs", 
     "gufyblocks:snow_slab", 
     "gufyblocks:snow_verticalslab", 

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "polished_calcite_bricks",
+  "pattern":
+  [
+    "##",
+    "##"
+  ],
+  "key":
+  {
+    "#": 
+    "gufyblocks:polished_calcite_bricks_verticalslab"
+  },
+  "result": 
+  {
+    "id": "minecraft:polished_calcite_bricks",
+    "count": 2
+  }
+}

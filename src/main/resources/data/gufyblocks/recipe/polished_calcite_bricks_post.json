@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": 
+  [
+    "#",
+    "#"
+  ],
+  "key": 
+  {
+    "#": 
+    "minecraft:polished_calcite_brick_wall"
+  },
+  "result": 
+  {
+    "id": "gufyblocks:polished_calcite_bricks_post",
+    "count": 4
+  }
+}

@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "gufyblocks:calcite_stairs"
+          "name": "minecraft:calcite_stairs"
         }
       ],
       "condition": {

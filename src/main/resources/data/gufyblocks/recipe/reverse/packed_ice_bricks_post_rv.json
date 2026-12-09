@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "packed_ice_bricks",
+  "pattern":
+  [
+    "##",
+    "##"
+  ],
+  "key":
+  {
+    "#": 
+    "gufyblocks:packed_ice_bricks_post"
+  },
+  "result": 
+  {
+    "id": "minecraft:packed_ice_bricks",
+    "count": 1
+  }
+}

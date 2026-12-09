@@ -1,6 +1,18 @@
 { 
   "replace": false, 
   "values": [ 
+    "gufyblocks:polished_calcite_bricks_verticalslab", 
+    "gufyblocks:polished_calcite_bricks_hopper", 
+    "gufyblocks:polished_calcite_bricks_post", 
+ 
+    "gufyblocks:polished_calcite_verticalslab", 
+    "gufyblocks:polished_calcite_hopper", 
+    "gufyblocks:polished_calcite_post", 
+ 
+    "gufyblocks:packed_ice_bricks_verticalslab", 
+    "gufyblocks:packed_ice_bricks_hopper", 
+    "gufyblocks:packed_ice_bricks_post", 
+ 
     "gufyblocks:poplar_framed_terracotta_cross", 
     "gufyblocks:poplar_framed_terracotta_right", 
     "gufyblocks:poplar_framed_terracotta_left", 

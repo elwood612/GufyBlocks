@@ -285,6 +285,9 @@ public class GufyRegistry
         add(new GufyFamilyBuilder().name("sulfur").parent(SULFUR).blockTypes(VANILLA_STONE_TYPES).buildFamily());
         add(new GufyFamilyBuilder().name("sulfur_brick").parent(SULFUR_BRICKS).blockTypes(VANILLA_STONE_TYPES).buildFamily());
         add(new GufyFamilyBuilder().name("polished_sulfur").parent(POLISHED_SULFUR).blockTypes(VANILLA_STONE_TYPES).buildFamily());
+        add(new GufyFamilyBuilder().name("packed_ice_bricks").parent(PACKED_ICE_BRICKS).blockTypes(VANILLA_STONE_TYPES).buildFamily());        add(new GufyFamilyBuilder().name("snow_bricks").parent(SNOW_BRICKS).blockTypes(VANILLA_STONE_TYPES).buildFamily());
+        add(new GufyFamilyBuilder().name("polished_calcite").parent(POLISHED_CALCITE).blockTypes(VANILLA_STONE_TYPES).buildFamily());
+        add(new GufyFamilyBuilder().name("polished_calcite_bricks").parent(POLISHED_CALCITE_BRICKS).blockTypes(VANILLA_STONE_TYPES).buildFamily());
 
         // ~~ TERRACOTTA ~~ //
         add(new GufyFamilyBuilder().name("terracotta").parent(TERRACOTTA).blockTypes(VANILLA_STONE_TYPES_ALL).buildFamily());

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:polished_calcite_bricks",
+  "result":  {
+  "id": "gufyblocks:polished_calcite_bricks_post",
+  "count": 2
+  }
+}

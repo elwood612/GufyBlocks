@@ -22,7 +22,7 @@
               "type": "minecraft:explosion_decay"
             }
           ],
-          "name": "gufyblocks:calcite_slab"
+          "name": "minecraft:calcite_slab"
         }
       ]
     }

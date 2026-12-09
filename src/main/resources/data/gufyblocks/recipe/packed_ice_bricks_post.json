@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": 
+  [
+    "#",
+    "#"
+  ],
+  "key": 
+  {
+    "#": 
+    "minecraft:packed_ice_brick_wall"
+  },
+  "result": 
+  {
+    "id": "gufyblocks:packed_ice_bricks_post",
+    "count": 4
+  }
+}

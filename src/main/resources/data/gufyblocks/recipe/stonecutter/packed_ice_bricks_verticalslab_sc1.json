@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:packed_ice",
+  "result":  {
+  "id": "gufyblocks:packed_ice_bricks_verticalslab",
+  "count": 2
+  }
+}

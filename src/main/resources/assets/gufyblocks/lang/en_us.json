@@ -1,4 +1,20 @@
 { 
+"block.gufyblocks.polished_calcite_bricks_verticalslab": "Polished Calcite Brick Vertical Slab",  
+"block.gufyblocks.polished_calcite_bricks_hopper": "Polished Calcite Brick Hopper",  
+"block.gufyblocks.polished_calcite_bricks_post": "Polished Calcite Brick Post",  
+ 
+"block.gufyblocks.polished_calcite_verticalslab": "Polished Calcite Vertical Slab",  
+"block.gufyblocks.polished_calcite_hopper": "Polished Calcite Hopper",  
+"block.gufyblocks.polished_calcite_post": "Polished Calcite Post",  
+ 
+"block.gufyblocks.snow_bricks_verticalslab": "Snow Brick Vertical Slab",  
+"block.gufyblocks.snow_bricks_hopper": "Snow Brick Hopper",  
+"block.gufyblocks.snow_bricks_post": "Snow Brick Post",  
+ 
+"block.gufyblocks.packed_ice_bricks_verticalslab": "Packed Ice Brick Vertical Slab",  
+"block.gufyblocks.packed_ice_bricks_hopper": "Packed Ice Brick Hopper",  
+"block.gufyblocks.packed_ice_bricks_post": "Packed Ice Brick Post",  
+ 
 "block.gufyblocks.poplar_framed_terracotta_cross": "Poplar Framed Terracotta Cross",  
 "block.gufyblocks.poplar_framed_terracotta_right": "Poplar Framed Terracotta Right",  
 "block.gufyblocks.poplar_framed_terracotta_left": "Poplar Framed Terracotta Left",  

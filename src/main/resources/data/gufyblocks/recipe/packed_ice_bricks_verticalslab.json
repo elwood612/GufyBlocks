@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": 
+  [
+    "#",
+	"#",
+	"#"
+  ],
+  "key": 
+  {
+    "#": 
+    "minecraft:packed_ice_bricks"
+  },
+  "result": 
+  {
+    "id": "gufyblocks:packed_ice_bricks_verticalslab",
+    "count": 6
+  }
+}

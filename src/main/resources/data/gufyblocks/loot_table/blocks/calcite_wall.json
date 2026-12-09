@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "gufyblocks:calcite_wall"
+          "name": "minecraft:calcite_wall"
         }
       ],
       "condition": {

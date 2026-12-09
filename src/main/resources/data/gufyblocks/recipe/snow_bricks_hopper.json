@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": 
+  [
+    "# #",
+    "###",
+    " # "
+  ],
+  "key": 
+  {
+    "#": 
+    "minecraft:snow_bricks"
+  },
+  "result": 
+  {
+    "id": "gufyblocks:snow_bricks_hopper",
+    "count": 6
+  }
+}
