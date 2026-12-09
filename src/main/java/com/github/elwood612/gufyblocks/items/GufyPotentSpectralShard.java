@@ -39,8 +39,8 @@ public class GufyPotentSpectralShard extends Item
             GufyUtil.execute("effect give @p minecraft:blindness 1 0 true", serverLevel, position, player);
 
             level.playSound((Player) null, position, SoundEvents.ENDERMAN_AMBIENT, SoundSource.NEUTRAL, 0.4f, 0.2f);
-            level.playSound((Player) null, position, SoundEvents.AMETHYST_BLOCK_BREAK, SoundSource.NEUTRAL, 1f, 0.25f);
-            level.playSound((Player) null, position, SoundEvents.AMETHYST_CLUSTER_BREAK, SoundSource.NEUTRAL, 0.8f, 0.35f);
+            level.playSound((Player) null, position, SoundEvents.AMETHYST_BLOCK.breakSound().get(), SoundSource.NEUTRAL, 1f, 0.25f);
+            level.playSound((Player) null, position, SoundEvents.AMETHYST_CLUSTER.breakSound().get(), SoundSource.NEUTRAL, 0.8f, 0.35f);
             level.playSound((Player) null, position, SoundEvents.BELL_RESONATE, SoundSource.NEUTRAL, 0.8f, 0.35f);
 
             ((ServerLevel) player.level()).sendParticles(

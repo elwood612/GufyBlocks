@@ -43,8 +43,8 @@ public class GufyExperienceOrb extends Item
                 itemstack.shrink(itemsUsed);
             }
 
-            level.playSound((Player) null, position, SoundEvents.SMALL_AMETHYST_BUD_BREAK, SoundSource.NEUTRAL, 0.6f, 0.5f);
-            level.playSound((Player) null, position, SoundEvents.GLASS_BREAK, SoundSource.NEUTRAL, 0.8f, 1.3f);
+            level.playSound((Player) null, position, SoundEvents.SMALL_AMETHYST_BUD.breakSound().get(), SoundSource.NEUTRAL, 0.6f, 0.5f);
+            level.playSound((Player) null, position, SoundEvents.GLASS.breakSound().get(), SoundSource.NEUTRAL, 0.8f, 1.3f);
 
             serverLevel.sendParticles(
                     ParticleTypes.HAPPY_VILLAGER,

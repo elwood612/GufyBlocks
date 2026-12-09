@@ -58,7 +58,7 @@ public class GufyUtil
         properties.isRandomlyTicking = parent.isRandomlyTicking;
         properties.lightEmission = parent.lightEmission;
         properties.mapColor = parent.mapColor;
-        properties.soundType = parent.soundType;
+        properties.blockSoundSet = parent.blockSoundSet;
         properties.friction = parent.friction;
         properties.speedFactor = parent.speedFactor;
         properties.dynamicShape = parent.dynamicShape;
@@ -113,15 +113,15 @@ public class GufyUtil
             case HOPPER -> createRegistry(name + "_hopper", () -> new GufyHopper(blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);
             case POST -> createRegistry(name + "_post", () -> new GufyPost(blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);
             case PILLAR -> createRegistry(name + "_pillar", () -> new RotatedPillarBlock(blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);
-            case TRAPDOOR -> createRegistry(name + "_trapdoor", () -> new TrapDoorBlock(BlockSetType.OAK, blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);
+            case TRAPDOOR -> createRegistry(name + "_trapdoor", () -> new TrapDoorBlock(BlockSetType.DEFAULT_WOOD, blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);
             case STONE_TRAPDOOR -> createRegistry(name + "_trapdoor", () -> new GufyTrapdoor(BlockSetType.IRON, blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);
-            case WOOL_TRAPDOOR -> createRegistry(name + "_trapdoor", () -> new GufyTrapdoor(BlockSetType.OAK, blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);
+            case WOOL_TRAPDOOR -> createRegistry(name + "_trapdoor", () -> new GufyTrapdoor(BlockSetType.DEFAULT_WOOD, blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);
             case PANEL -> createRegistry(name + "_panel", () -> new GufyPanel(blockProperties), blockProperties, compostableSlab, furnaceFuelSlab);
             case FENCE -> createRegistry(name + "_fence", () -> new FenceBlock(blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);
             case FENCEGATE -> createRegistry(name + "_fence_gate", () -> new FenceGateBlock(blockProperties, SoundEvents.FENCE_GATE_CLOSE, SoundEvents.FENCE_GATE_OPEN), blockProperties, compostableBlock, furnaceFuelBlock);
             case PARQUET -> createRegistry(name + "_parquet", () -> new Block(blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);
             case WATTLEFENCE -> createRegistry(name, () -> new GufyWattleFence(blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);
-            case WAGONWHEEL -> createRegistry(name, () -> new TrapDoorBlock(BlockSetType.OAK, blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);
+            case WAGONWHEEL -> createRegistry(name, () -> new TrapDoorBlock(BlockSetType.DEFAULT_WOOD, blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);
             case PANE -> createRegistry(name + "_pane", () -> new IronBarsBlock(blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);
             case CHISELED -> createRegistry("chiseled_" + name, () -> new Block(blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);
             case FRAMED_LEFT -> createRegistry(name + "_left", () -> new Block(blockProperties), blockProperties, compostableBlock, furnaceFuelBlock);

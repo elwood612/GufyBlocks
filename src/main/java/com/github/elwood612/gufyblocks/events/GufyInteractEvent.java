@@ -59,7 +59,7 @@ public class GufyInteractEvent
                 mob.addEffect(new MobEffectInstance(MobEffects.GLOWING, 40, 0));
 
                 serverLevel.playSound(null, mob.blockPosition(), SoundEvents.ENCHANTMENT_TABLE_USE, SoundSource.NEUTRAL);
-                serverLevel.playSound((Player) null, mob.blockPosition(), SoundEvents.GLASS_BREAK, SoundSource.NEUTRAL, 0.6f, 1.5f);
+                serverLevel.playSound((Player) null, mob.blockPosition(), SoundEvents.GLASS.breakSound().get(), SoundSource.NEUTRAL, 0.6f, 1.5f);
                 serverLevel.sendParticles(
                         ParticleTypes.COMPOSTER,
                         player.getX(), player.getY(), player.getZ(),

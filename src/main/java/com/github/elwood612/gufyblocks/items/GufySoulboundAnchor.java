@@ -66,7 +66,7 @@ public class GufySoulboundAnchor extends Item
                 GufyUtil.awardAdvancement(serverLevel, serverPlayer, "use_soulbound_crystal");
             }
 
-            player.level().playSound((Player) null, player.blockPosition(), SoundEvents.AMETHYST_CLUSTER_BREAK, SoundSource.NEUTRAL);
+            player.level().playSound((Player) null, player.blockPosition(), SoundEvents.AMETHYST_CLUSTER.breakSound().get(), SoundSource.NEUTRAL);
             player.level().playSound((Player) null, pos, SoundEvents.CHORUS_FRUIT_TELEPORT, SoundSource.PLAYERS, 0.5F, 0.4F);
 
             ((ServerLevel) player.level()).sendParticles(

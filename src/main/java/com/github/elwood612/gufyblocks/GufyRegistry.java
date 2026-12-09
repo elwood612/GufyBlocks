@@ -3,16 +3,16 @@ package com.github.elwood612.gufyblocks;
 import com.github.elwood612.gufyblocks.blocks.blockUtil.GufyBlockTypes;
 import com.github.elwood612.gufyblocks.effects.GufyInsomniaEffect;
 import com.github.elwood612.gufyblocks.items.*;
-import com.github.elwood612.gufyblocks.util.GufyCompassData;
-import com.github.elwood612.gufyblocks.util.GufyFamilyBuilder;
-import com.github.elwood612.gufyblocks.util.GufyUtil;
+import com.github.elwood612.gufyblocks.util.*;
 import com.github.elwood612.gufyblocks.blocks.blockUtil.GufyProperties;
 import com.mojang.serialization.Codec;
+import com.mojang.serialization.MapCodec;
+import net.minecraft.client.core.registries.BuiltInClientRegistries;
+import net.minecraft.client.renderer.item.properties.conditional.ConditionalItemModelProperty;
 import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.particles.ParticleType;
-import net.minecraft.core.particles.SimpleParticleType;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -52,6 +52,9 @@ public class GufyRegistry
     public static final DeferredRegister<DataComponentType<?>> DATA_COMPONENT_TYPES = DeferredRegister.create(Registries.DATA_COMPONENT_TYPE, MODID);
     public static final DeferredRegister<ParticleType<?>> PARTICLES = DeferredRegister.create(BuiltInRegistries.PARTICLE_TYPE, MODID);
     public static final DeferredRegister<MobEffect> MOB_EFFECTS = DeferredRegister.create(BuiltInRegistries.MOB_EFFECT, MODID);
+
+    public static final DeferredRegister<MapCodec<? extends ConditionalItemModelProperty>> CONDITIONAL_ITEM_MODELS =
+            DeferredRegister.create(BuiltInClientRegistries.CONDITIONAL_ITEM_MODEL_PROPERTY_TYPE, MODID);
 
     private static final GufyBlockTypes[] GUFY_STONE_TYPES = GufyUtil.blocktypeBuilder().get(0);
     private static final GufyBlockTypes[] VANILLA_STONE_TYPES = GufyUtil.blocktypeBuilder().get(1);
@@ -593,9 +596,6 @@ public class GufyRegistry
 
 
     //****************************MISC******************************//
-    public static final Supplier<SimpleParticleType> MONOCLE_PARTICLE = PARTICLES.register("monocle_particle",
-            () -> new SimpleParticleType(false));
-
     public static final Holder<MobEffect> INSOMNIA = MOB_EFFECTS.register("gufy_insomnia",
             () -> new GufyInsomniaEffect(MobEffectCategory.HARMFUL, 0xBF1DBB));
 
@@ -665,6 +665,12 @@ public class GufyRegistry
                     .persistent(GufyCompassData.CODEC)
                     .build()
     );
+
+    public static final Supplier<MapCodec<GufyOwnership>> HAS_OWNER =
+            CONDITIONAL_ITEM_MODELS.register("has_owner", () -> GufyOwnership.MAP_CODEC);
+
+    public static final Supplier<MapCodec<GufyStoredBiome>> HAS_STORED_BIOME =
+            CONDITIONAL_ITEM_MODELS.register("has_stored_biome", () -> GufyStoredBiome.MAP_CODEC);
     //**************************************************************//
 
 

@@ -118,6 +118,6 @@ public class GufyPhasingVial extends Item
         );
         level.playSound((Player) null, center.x, center.y + 1, center.z, SoundEvents.BEACON_AMBIENT, SoundSource.NEUTRAL, 0.8f, 0.4f);
         level.playSound((Player) null, player.position().x, player.position().y + 1, player.position().z, SoundEvents.ENDERMAN_TELEPORT, SoundSource.NEUTRAL, 1f, 2.5f);
-        level.playSound((Player) null, center.x, center.y + 1, center.z, SoundEvents.AMETHYST_CLUSTER_BREAK, SoundSource.NEUTRAL, 0.4f, 0.5f);
+        level.playSound((Player) null, center.x, center.y + 1, center.z, SoundEvents.AMETHYST_CLUSTER.breakSound().get(), SoundSource.NEUTRAL, 0.4f, 0.5f);
     }
 }

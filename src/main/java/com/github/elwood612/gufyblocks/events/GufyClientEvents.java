@@ -5,10 +5,7 @@ import com.github.elwood612.gufyblocks.GufyRegistry;
 import com.github.elwood612.gufyblocks.items.*;
 import com.github.elwood612.gufyblocks.items.itemUtil.LightyActivator;
 import com.github.elwood612.gufyblocks.util.*;
-//import com.mojang.blaze3d.vertex.VertexFormat;
 import net.minecraft.ChatFormatting;
-//import net.minecraft.client.renderer.MultiBufferSource;
-//import net.minecraft.client.renderer.ShapeRenderer;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.ItemStack;
@@ -21,13 +18,6 @@ import net.neoforged.neoforge.event.entity.player.ItemTooltipEvent;
 @EventBusSubscriber(modid = GufyBlocks.MODID, value = Dist.CLIENT)
 public class GufyClientEvents
 {
-    // Adds model properties to alter appearance of certain items
-    @SubscribeEvent
-    public static void registerConditionalProperties(RegisterConditionalItemModelPropertyEvent event) {
-        event.register(Identifier.fromNamespaceAndPath(GufyBlocks.MODID, "has_owner"), GufyOwnership.MAP_CODEC);
-        event.register(Identifier.fromNamespaceAndPath(GufyBlocks.MODID, "has_stored_biome"), GufyStoredBiome.MAP_CODEC);
-    }
-
     @SubscribeEvent
     public static void onLogin(ClientPlayerNetworkEvent.LoggingIn event) {
         LightyActivator.initialize();

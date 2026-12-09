@@ -2,8 +2,10 @@ package com.github.elwood612.gufyblocks.blocks;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionResult;
@@ -15,6 +17,7 @@ import net.minecraft.world.level.*;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.HorizontalDirectionalBlock;
 import net.minecraft.world.level.block.SimpleWaterloggedBlock;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
@@ -29,6 +32,7 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 import javax.annotation.Nullable;
+import java.util.Optional;
 import java.util.function.BiConsumer;
 
 // GufyTrapdoor copies the entire TrapDoorBlock class
@@ -54,7 +58,9 @@ public class GufyTrapdoor extends HorizontalDirectionalBlock implements SimpleWa
     protected static final VoxelShape BOTTOM_AABB;
     protected static final VoxelShape TOP_AABB;
     private final BlockSetType type;
-    private final SoundEvent soundEvent;
+    private final Optional<ResourceKey<BlockSoundSet>> soundSet;
+    private final SoundEvent soundEventOpen;
+    private final SoundEvent soundEventClose;
 
 //    public MapCodec<? extends GufyTrapdoor> codec() {
 //        return CODEC;
@@ -63,7 +69,15 @@ public class GufyTrapdoor extends HorizontalDirectionalBlock implements SimpleWa
     public GufyTrapdoor(BlockSetType type, BlockBehaviour.Properties properties) {
         super(properties);
         this.type = type;
-        this.soundEvent = properties.soundType.getPlaceSound();
+        this.soundSet = properties.blockSoundSet;
+        if (type == BlockSetType.STONE) {
+            this.soundEventOpen = BlockSetType.STONE.trapdoorOpen();
+            this.soundEventClose = BlockSetType.STONE.trapdoorClose();
+        }
+        else {
+            this.soundEventOpen = SoundEvents.WOOL.breakSound().get().value();
+            this.soundEventClose = SoundEvents.WOOL.breakSound().get().value();
+        }
         this.registerDefaultState((BlockState)((BlockState)((BlockState)((BlockState)((BlockState)((BlockState)this.stateDefinition.any()).setValue(FACING, Direction.NORTH)).setValue(OPEN, false)).setValue(HALF, Half.BOTTOM)).setValue(POWERED, false)).setValue(WATERLOGGED, false));
     }
 
@@ -130,7 +144,7 @@ public class GufyTrapdoor extends HorizontalDirectionalBlock implements SimpleWa
     }
 
     protected void playSound(@Nullable Player player, Level level, BlockPos pos, boolean isOpened) {
-        level.playSound(player, pos, soundEvent, SoundSource.BLOCKS, 1.0F, level.getRandom().nextFloat() * 0.1F + 0.9F);
+        level.playSound(player, pos, isOpened ? soundEventOpen : soundEventClose, SoundSource.BLOCKS, 1.0F, level.getRandom().nextFloat() * 0.1F + 0.9F);
         level.gameEvent(player, isOpened ? GameEvent.BLOCK_OPEN : GameEvent.BLOCK_CLOSE, pos);
     }
 
@@ -174,7 +188,7 @@ public class GufyTrapdoor extends HorizontalDirectionalBlock implements SimpleWa
     }
 
     protected FluidState getFluidState(BlockState state) {
-        return (Boolean)state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
+        return (Boolean)state.getValue(WATERLOGGED) ? Fluids.WATER.getSource() : super.getFluidState(state);
     }
 
     protected BlockState updateShape(BlockState p_57554_, LevelReader p_374386_, ScheduledTickAccess p_374038_, BlockPos p_57558_, Direction p_57555_, BlockPos p_57559_, BlockState p_57556_, RandomSource p_374093_) {

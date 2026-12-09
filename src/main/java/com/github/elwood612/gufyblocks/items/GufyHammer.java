@@ -18,10 +18,12 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.gameevent.GameEvent;
+import net.neoforged.neoforge.common.data.SoundDefinition;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.Optional;
@@ -46,8 +48,8 @@ public class GufyHammer extends Item
             } else {
                 Player player = context.getPlayer();
                 ItemStack itemstack = context.getItemInHand();
-                SoundType soundType = blockstate.getSoundType(level, blockpos, player);
-                SoundEvent soundEvent = soundType.getBreakSound();
+                BlockSoundSet soundType = blockstate.getSounds(level, blockpos, player);
+                SoundEvent soundEvent = soundType.breakSound().get().value();
 
                 if (player instanceof ServerPlayer serverPlayer) {
                     CriteriaTriggers.ITEM_USED_ON_BLOCK.trigger(serverPlayer, blockpos, itemstack);

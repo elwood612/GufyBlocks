@@ -60,7 +60,7 @@ public class MemoryCharmInteraction
                 }
 
                 serverLevel.playSound(null, villager.blockPosition(), SoundEvents.VILLAGER_YES, SoundSource.NEUTRAL);
-                serverLevel.playSound((Player) null, villager.blockPosition(), SoundEvents.TUFF_BRICKS_BREAK, SoundSource.NEUTRAL, 0.9f, 1.2f);
+                serverLevel.playSound((Player) null, villager.blockPosition(), SoundEvents.TUFF_BRICKS.breakSound().get(), SoundSource.NEUTRAL, 0.9f, 1.2f);
                 serverLevel.playSound((Player) null, villager.blockPosition(), SoundEvents.BEACON_ACTIVATE, SoundSource.NEUTRAL, 0.5f, 1.5f);
                 serverLevel.sendParticles(
                         ParticleTypes.HAPPY_VILLAGER,
