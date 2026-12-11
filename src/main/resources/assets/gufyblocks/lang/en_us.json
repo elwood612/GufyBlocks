@@ -2837,6 +2837,7 @@
 "item.gufyblocks.monocle": "Monocle",
 "item.gufyblocks.stillstone": "Curious Coin",
 "item.gufyblocks.atlas": "Atlas",
+"item.gufyblocks.wrench": "Wrench",
 
 "message.gufyblocks.teleport_self":  "§cYou cannot teleport to yourself! §r",
 "message.gufyblocks.teleport_dimension":  "§cLinked player is in another dimension! §r",
@@ -2934,7 +2935,9 @@
 "advancements.gufyblocks.make_cracked_title": "Crack it open",
 "advancements.gufyblocks.make_cracked_description": "Use a hammer to give a stone cracks",
 "advancements.gufyblocks.change_framed_title": "Frame it",
-"advancements.gufyblocks.change_framed_description": "Use a hammer to change a framed block's look",
+"advancements.gufyblocks.change_framed_description": "Use a wrench to change a framed block's look",
+"advancements.gufyblocks.rotate_block_title": "Rotate it",
+"advancements.gufyblocks.rotate_block_description": "Use a wrench to rotate a block",
 "advancements.gufyblocks.trade_coin_title": "A better deal",
 "advancements.gufyblocks.trade_coin_description": "Trade a Curious Coin to a Wandering Trader",
 

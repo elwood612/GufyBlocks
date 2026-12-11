@@ -2,10 +2,7 @@ package com.github.elwood612.gufyblocks.util;
 
 import com.github.elwood612.gufyblocks.GufyRegistry;
 import com.github.elwood612.gufyblocks.blocks.*;
-import com.github.elwood612.gufyblocks.blocks.blockUtil.GufyBlockTypes;
-import com.github.elwood612.gufyblocks.blocks.blockUtil.GufyCrackable;
-import com.github.elwood612.gufyblocks.blocks.blockUtil.GufyMossable;
-import com.github.elwood612.gufyblocks.blocks.blockUtil.GufyPottable;
+import com.github.elwood612.gufyblocks.blocks.blockUtil.*;
 import net.minecraft.CrashReport;
 import net.minecraft.CrashReportCategory;
 import net.minecraft.ReportedException;
@@ -13,6 +10,7 @@ import net.minecraft.advancements.AdvancementHolder;
 import net.minecraft.commands.CommandSource;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -29,9 +27,11 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.piston.PistonBaseBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProvider;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import net.minecraft.world.phys.Vec2;
@@ -181,18 +181,71 @@ public class GufyUtil
 
     //***********************GET MAPPED BLOCKS*********************************//
     public static Optional<BlockState> getMossy(BlockState blockState) {
-        return Optional.ofNullable(GufyMossable.MOSSABLES.get().get(blockState.getBlock())).map((newBlockState) ->
-                newBlockState.withPropertiesOf(blockState));
+        return Optional.ofNullable(GufyMossable.MOSSABLES.get().get(blockState.getBlock()))
+                .map((newBlockState) -> newBlockState.withPropertiesOf(blockState));
     }
 
     public static Optional<BlockState> getCracked(BlockState blockState) {
-        return Optional.ofNullable(GufyCrackable.CRACKABLES.get().get(blockState.getBlock())).map((newBlockState) ->
-                newBlockState.withPropertiesOf(blockState));
+        return Optional.ofNullable(GufyCrackable.CRACKABLES.get().get(blockState.getBlock()))
+                .map((newBlockState) -> newBlockState.withPropertiesOf(blockState));
     }
 
     public static Optional<BlockState> getPotted(Item item, BlockState state) {
-        return Optional.ofNullable(GufyPottable.POTTABLES.get().get(item)).map((newBlockState) ->
-                newBlockState.withPropertiesOf(state));
+        return Optional.ofNullable(GufyPottable.POTTABLES.get().get(item))
+                .map((newBlockState) -> newBlockState.withPropertiesOf(state));
+    }
+
+    public static Optional<BlockState> getFramed(BlockState state) {
+        return Optional.ofNullable(GufyFrameable.FRAMEABLES.get().get(state.getBlock()))
+                .map((newBlockState) -> newBlockState.withPropertiesOf(state));
+    }
+
+    public static Optional<BlockState> getRotated(BlockState state) {
+        if (state.hasProperty(BlockStateProperties.EXTENDED) && state.getValue(BlockStateProperties.EXTENDED)) return Optional.empty();
+        if (state.hasProperty(BlockStateProperties.POWERED) && state.getValue(BlockStateProperties.POWERED)) return Optional.empty();
+        if (state.hasProperty(BlockStateProperties.OPEN)) return Optional.empty();
+//
+//        if (state.getBlock() instanceof WallTorchBlock) return Optional.empty();
+//        if (state.getBlock() instanceof WallSignBlock) return Optional.empty();
+//        if (state.getBlock() instanceof BedBlock) return Optional.empty();
+//        if (state.getBlock() instanceof AbstractChestBlock) return Optional.empty();
+
+        if (!((state.getBlock() instanceof StairBlock)
+            || (state.getBlock() instanceof RotatedPillarBlock)
+            || (state.getBlock() instanceof DirectionalBlock)
+            || (state.getBlock() instanceof HorizontalDirectionalBlock)))
+            return Optional.empty();
+
+        if (state.hasProperty(BlockStateProperties.FACING)) {
+            return state.getOptionalValue(BlockStateProperties.FACING)
+                .filter(facing -> facing.getAxis().isHorizontal())
+                .map(facing -> state.setValue(BlockStateProperties.FACING, facing.getClockWise()));
+        }
+
+        if (state.hasProperty(BlockStateProperties.HORIZONTAL_FACING)) {
+            return state.getOptionalValue(BlockStateProperties.HORIZONTAL_FACING)
+                .map(facing -> state.setValue(BlockStateProperties.HORIZONTAL_FACING, facing.getClockWise()));
+        }
+
+        if (state.hasProperty(BlockStateProperties.AXIS)) {
+            Direction.Axis axis = state.getValue(BlockStateProperties.AXIS);
+            if (axis == Direction.Axis.Y) return Optional.empty();
+
+            return Optional.of(state.setValue(
+                    BlockStateProperties.AXIS,
+                    axis == Direction.Axis.X ? Direction.Axis.Z : Direction.Axis.X
+            ));
+        }
+
+        if (state.hasProperty(BlockStateProperties.HORIZONTAL_AXIS)) {
+            Direction.Axis axis = state.getValue(BlockStateProperties.HORIZONTAL_AXIS);
+            return Optional.of(state.setValue(
+                    BlockStateProperties.HORIZONTAL_AXIS,
+                    axis == Direction.Axis.X ? Direction.Axis.Z : Direction.Axis.X
+            ));
+        }
+
+        return Optional.empty();
     }
 
 

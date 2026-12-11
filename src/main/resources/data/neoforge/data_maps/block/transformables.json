@@ -1,6 +1,332 @@
 {
 	"replace": false,
 	"values": {
+		"minecraft:stripped_oak_wood": {
+			"transformers": {
+				"minecraft:axe": {
+					"block_state_provider": {
+						"type": "minecraft:rule_based",
+						"rules": [
+							{
+								"if_true": {
+									"type": "minecraft:matching_blocks",
+									"blocks": "minecraft:stripped_oak_wood"
+								},
+								"then": {
+									"type": "minecraft:copy_properties",
+									"source": {
+										"id": "gufyblocks:chiseled_stripped_oak_wood"
+									}
+								}
+							}
+						]
+					},
+					"sound": "minecraft:item.axe.strip",
+					"item_damage_per_use": 1
+				}
+			}
+		},
+		"minecraft:stripped_spruce_wood": {
+			"transformers": {
+				"minecraft:axe": {
+					"block_state_provider": {
+						"type": "minecraft:rule_based",
+						"rules": [
+							{
+								"if_true": {
+									"type": "minecraft:matching_blocks",
+									"blocks": "minecraft:stripped_spruce_wood"
+								},
+								"then": {
+									"type": "minecraft:copy_properties",
+									"source": {
+										"id": "gufyblocks:chiseled_stripped_spruce_wood"
+									}
+								}
+							}
+						]
+					},
+					"sound": "minecraft:item.axe.strip",
+					"item_damage_per_use": 1
+				}
+			}
+		},
+		"minecraft:stripped_acacia_wood": {
+			"transformers": {
+				"minecraft:axe": {
+					"block_state_provider": {
+						"type": "minecraft:rule_based",
+						"rules": [
+							{
+								"if_true": {
+									"type": "minecraft:matching_blocks",
+									"blocks": "minecraft:stripped_acacia_wood"
+								},
+								"then": {
+									"type": "minecraft:copy_properties",
+									"source": {
+										"id": "gufyblocks:chiseled_stripped_acacia_wood"
+									}
+								}
+							}
+						]
+					},
+					"sound": "minecraft:item.axe.strip",
+					"item_damage_per_use": 1
+				}
+			}
+		},
+		"minecraft:stripped_birch_wood": {
+			"transformers": {
+				"minecraft:axe": {
+					"block_state_provider": {
+						"type": "minecraft:rule_based",
+						"rules": [
+							{
+								"if_true": {
+									"type": "minecraft:matching_blocks",
+									"blocks": "minecraft:stripped_birch_wood"
+								},
+								"then": {
+									"type": "minecraft:copy_properties",
+									"source": {
+										"id": "gufyblocks:chiseled_stripped_birch_wood"
+									}
+								}
+							}
+						]
+					},
+					"sound": "minecraft:item.axe.strip",
+					"item_damage_per_use": 1
+				}
+			}
+		},
+		"minecraft:stripped_jungle_wood": {
+			"transformers": {
+				"minecraft:axe": {
+					"block_state_provider": {
+						"type": "minecraft:rule_based",
+						"rules": [
+							{
+								"if_true": {
+									"type": "minecraft:matching_blocks",
+									"blocks": "minecraft:stripped_jungle_wood"
+								},
+								"then": {
+									"type": "minecraft:copy_properties",
+									"source": {
+										"id": "gufyblocks:chiseled_stripped_jungle_wood"
+									}
+								}
+							}
+						]
+					},
+					"sound": "minecraft:item.axe.strip",
+					"item_damage_per_use": 1
+				}
+			}
+		},
+		"minecraft:stripped_dark_oak_wood": {
+			"transformers": {
+				"minecraft:axe": {
+					"block_state_provider": {
+						"type": "minecraft:rule_based",
+						"rules": [
+							{
+								"if_true": {
+									"type": "minecraft:matching_blocks",
+									"blocks": "minecraft:stripped_dark_oak_wood"
+								},
+								"then": {
+									"type": "minecraft:copy_properties",
+									"source": {
+										"id": "gufyblocks:chiseled_stripped_dark_oak_wood"
+									}
+								}
+							}
+						]
+					},
+					"sound": "minecraft:item.axe.strip",
+					"item_damage_per_use": 1
+				}
+			}
+		},
+		"minecraft:stripped_bamboo_block": {
+			"transformers": {
+				"minecraft:axe": {
+					"block_state_provider": {
+						"type": "minecraft:rule_based",
+						"rules": [
+							{
+								"if_true": {
+									"type": "minecraft:matching_blocks",
+									"blocks": "minecraft:stripped_bamboo_block"
+								},
+								"then": {
+									"type": "minecraft:copy_properties",
+									"source": {
+										"id": "gufyblocks:chiseled_stripped_bamboo_block"
+									}
+								}
+							}
+						]
+					},
+					"sound": "minecraft:item.axe.strip",
+					"item_damage_per_use": 1
+				}
+			}
+		},
+		"minecraft:stripped_cherry_wood": {
+			"transformers": {
+				"minecraft:axe": {
+					"block_state_provider": {
+						"type": "minecraft:rule_based",
+						"rules": [
+							{
+								"if_true": {
+									"type": "minecraft:matching_blocks",
+									"blocks": "minecraft:stripped_cherry_wood"
+								},
+								"then": {
+									"type": "minecraft:copy_properties",
+									"source": {
+										"id": "gufyblocks:chiseled_stripped_cherry_wood"
+									}
+								}
+							}
+						]
+					},
+					"sound": "minecraft:item.axe.strip",
+					"item_damage_per_use": 1
+				}
+			}
+		},
+		"minecraft:stripped_mangrove_wood": {
+			"transformers": {
+				"minecraft:axe": {
+					"block_state_provider": {
+						"type": "minecraft:rule_based",
+						"rules": [
+							{
+								"if_true": {
+									"type": "minecraft:matching_blocks",
+									"blocks": "minecraft:stripped_mangrove_wood"
+								},
+								"then": {
+									"type": "minecraft:copy_properties",
+									"source": {
+										"id": "gufyblocks:chiseled_stripped_mangrove_wood"
+									}
+								}
+							}
+						]
+					},
+					"sound": "minecraft:item.axe.strip",
+					"item_damage_per_use": 1
+				}
+			}
+		},
+		"minecraft:stripped_crimson_hyphae": {
+			"transformers": {
+				"minecraft:axe": {
+					"block_state_provider": {
+						"type": "minecraft:rule_based",
+						"rules": [
+							{
+								"if_true": {
+									"type": "minecraft:matching_blocks",
+									"blocks": "minecraft:stripped_crimson_hyphae"
+								},
+								"then": {
+									"type": "minecraft:copy_properties",
+									"source": {
+										"id": "gufyblocks:chiseled_stripped_crimson_hyphae"
+									}
+								}
+							}
+						]
+					},
+					"sound": "minecraft:item.axe.strip",
+					"item_damage_per_use": 1
+				}
+			}
+		},
+		"minecraft:stripped_warped_hyphae": {
+			"transformers": {
+				"minecraft:axe": {
+					"block_state_provider": {
+						"type": "minecraft:rule_based",
+						"rules": [
+							{
+								"if_true": {
+									"type": "minecraft:matching_blocks",
+									"blocks": "minecraft:stripped_warped_hyphae"
+								},
+								"then": {
+									"type": "minecraft:copy_properties",
+									"source": {
+										"id": "gufyblocks:chiseled_stripped_warped_hyphae"
+									}
+								}
+							}
+						]
+					},
+					"sound": "minecraft:item.axe.strip",
+					"item_damage_per_use": 1
+				}
+			}
+		},
+		"minecraft:stripped_poplar_wood": {
+			"transformers": {
+				"minecraft:axe": {
+					"block_state_provider": {
+						"type": "minecraft:rule_based",
+						"rules": [
+							{
+								"if_true": {
+									"type": "minecraft:matching_blocks",
+									"blocks": "minecraft:stripped_poplar_wood"
+								},
+								"then": {
+									"type": "minecraft:copy_properties",
+									"source": {
+										"id": "gufyblocks:chiseled_stripped_poplar_wood"
+									}
+								}
+							}
+						]
+					},
+					"sound": "minecraft:item.axe.strip",
+					"item_damage_per_use": 1
+				}
+			}
+		},
+		"minecraft:stripped_pale_oak_wood": {
+			"transformers": {
+				"minecraft:axe": {
+					"block_state_provider": {
+						"type": "minecraft:rule_based",
+						"rules": [
+							{
+								"if_true": {
+									"type": "minecraft:matching_blocks",
+									"blocks": "minecraft:stripped_pale_oak_wood"
+								},
+								"then": {
+									"type": "minecraft:copy_properties",
+									"source": {
+										"id": "gufyblocks:chiseled_stripped_pale_oak_wood"
+									}
+								}
+							}
+						]
+					},
+					"sound": "minecraft:item.axe.strip",
+					"item_damage_per_use": 1
+				}
+			}
+		},
+		
 		"gufyblocks:poplar_wood_stairs": {
 			"transformers": {
 				"minecraft:axe": {

@@ -61,7 +61,7 @@ public class GufyHammer extends Item
                 }
                 level.setBlock(blockpos, (BlockState)crackedVersion.get(), 11);
                 level.gameEvent(GameEvent.BLOCK_CHANGE, blockpos, GameEvent.Context.of(player, (BlockState)crackedVersion.get()));
-                level.playSound(player, blockpos, soundEvent, SoundSource.BLOCKS, 1.0F, level.getRandom().nextFloat() * 0.1F + 0.9F);
+                level.playSound(null, blockpos, soundEvent, SoundSource.BLOCKS, 1.0F, level.getRandom().nextFloat() * 0.1F + 0.9F);
                 level.levelEvent(player, 2001, blockpos, Block.BLOCK_STATE_REGISTRY.getId(blockstate));
 
                 return InteractionResult.SUCCESS;
