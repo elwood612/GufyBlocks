@@ -1,10 +1,10 @@
 package com.github.elwood612.gufyblocks;
 
 import com.github.elwood612.gufyblocks.blocks.blockUtil.GufyBlockTypes;
+import com.github.elwood612.gufyblocks.blocks.blockUtil.GufyProperties;
 import com.github.elwood612.gufyblocks.effects.GufyInsomniaEffect;
 import com.github.elwood612.gufyblocks.items.*;
 import com.github.elwood612.gufyblocks.util.*;
-import com.github.elwood612.gufyblocks.blocks.blockUtil.GufyProperties;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.MapCodec;
 import net.minecraft.client.core.registries.BuiltInClientRegistries;
@@ -24,7 +24,8 @@ import net.minecraft.world.effect.MobEffectCategory;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.*;
 import net.minecraft.world.item.component.Consumables;
-import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.WeatheringCopper;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProvider;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;

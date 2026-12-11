@@ -1,9 +1,5 @@
 package com.github.elwood612.gufyblocks.items;
 
-import com.github.elwood612.gufyblocks.util.GufyPhasingHandler;
-import com.github.elwood612.gufyblocks.util.GufyScheduler;
-import com.github.elwood612.gufyblocks.util.GufyUtil;
-import net.minecraft.core.BlockPos;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
@@ -17,7 +13,6 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.component.Consumable;
-import net.minecraft.world.level.GameType;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.NotNull;

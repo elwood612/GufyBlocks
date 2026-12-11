@@ -1,12 +1,7 @@
 package com.github.elwood612.gufyblocks;
 
-import com.github.elwood612.gufyblocks.items.itemUtil.ClientMemoryPayloadHandler;
-import com.github.elwood612.gufyblocks.items.itemUtil.ServerMemoryPayloadHandler;
-import com.github.elwood612.gufyblocks.items.itemUtil.WorkstationRequest;
-import com.github.elwood612.gufyblocks.items.itemUtil.WorkstationResponse;
-import com.github.elwood612.gufyblocks.network.*;
-import com.github.elwood612.gufyblocks.items.itemUtil.ClientLightyPayloadHandler;
-import com.github.elwood612.gufyblocks.items.itemUtil.LightyRequest;
+import com.github.elwood612.gufyblocks.items.itemUtil.*;
+import com.github.elwood612.gufyblocks.network.GufyVersionCheckPayload;
 import com.mojang.logging.LogUtils;
 import net.minecraft.network.chat.Component;
 import net.neoforged.bus.api.IEventBus;

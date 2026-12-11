@@ -2,11 +2,10 @@ package com.github.elwood612.gufyblocks.util;
 
 import com.github.elwood612.gufyblocks.GufyRegistry;
 import com.github.elwood612.gufyblocks.blocks.*;
-import com.github.elwood612.gufyblocks.blocks.blockUtil.*;
-import com.github.elwood612.gufyblocks.blocks.GufyWeatheringHopper;
-import com.github.elwood612.gufyblocks.blocks.GufyWeatheringPost;
-import com.github.elwood612.gufyblocks.blocks.GufyWeatheringVerticalSlab;
-import com.github.elwood612.gufyblocks.blocks.GufyWeatheringWall;
+import com.github.elwood612.gufyblocks.blocks.blockUtil.GufyBlockTypes;
+import com.github.elwood612.gufyblocks.blocks.blockUtil.GufyCrackable;
+import com.github.elwood612.gufyblocks.blocks.blockUtil.GufyMossable;
+import com.github.elwood612.gufyblocks.blocks.blockUtil.GufyPottable;
 import net.minecraft.CrashReport;
 import net.minecraft.CrashReportCategory;
 import net.minecraft.ReportedException;
@@ -40,7 +39,9 @@ import net.minecraft.world.phys.Vec3;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import org.jetbrains.annotations.Nullable;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Optional;
 
 import static com.github.elwood612.gufyblocks.GufyBlocks.MODID;
 import static com.github.elwood612.gufyblocks.GufyRegistry.createRegistry;

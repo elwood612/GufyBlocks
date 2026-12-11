@@ -2,8 +2,6 @@ package com.github.elwood612.gufyblocks.items;
 
 import com.github.elwood612.gufyblocks.items.itemUtil.AtlasClient;
 import com.github.elwood612.gufyblocks.util.GufyUtil;
-import net.minecraft.client.KeyMapping;
-import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -13,12 +11,9 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.component.SwingAnimation;
 import net.minecraft.world.level.Level;
 import net.neoforged.fml.ModList;
 import org.jetbrains.annotations.NotNull;
-
-import java.util.Arrays;
 
 public class GufyAtlas extends Item
 {
