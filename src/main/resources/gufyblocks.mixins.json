@@ -6,7 +6,8 @@
   "mixins": [
     "DoorBlockMixin",
     "ScaffoldingBlockMixin",
-    "PlayerMixin"
+    "PlayerMixin",
+    "FireChargeItemMixin"
   ],
   "client": [
   ],

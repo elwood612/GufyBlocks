@@ -204,11 +204,6 @@ public class GufyUtil
         if (state.hasProperty(BlockStateProperties.EXTENDED) && state.getValue(BlockStateProperties.EXTENDED)) return Optional.empty();
         if (state.hasProperty(BlockStateProperties.POWERED) && state.getValue(BlockStateProperties.POWERED)) return Optional.empty();
         if (state.hasProperty(BlockStateProperties.OPEN)) return Optional.empty();
-//
-//        if (state.getBlock() instanceof WallTorchBlock) return Optional.empty();
-//        if (state.getBlock() instanceof WallSignBlock) return Optional.empty();
-//        if (state.getBlock() instanceof BedBlock) return Optional.empty();
-//        if (state.getBlock() instanceof AbstractChestBlock) return Optional.empty();
 
         if (!((state.getBlock() instanceof StairBlock)
             || (state.getBlock() instanceof RotatedPillarBlock)

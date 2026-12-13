@@ -1,0 +1,1356 @@
+[
+  {
+    "block_state_provider": {
+      "type": "minecraft:rule_based",
+      "rules": [
+          {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:stone_bricks"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "minecraft:cracked_stone_bricks"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:stone_brick_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_stone_bricks_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:stone_brick_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_stone_bricks_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:stone_brick_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_stone_bricks_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:stone_bricks_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_stone_bricks_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:stone_bricks_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_stone_bricks_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:stone_bricks_post"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_stone_bricks_post"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:cobblestone_bricks"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_cobblestone_bricks"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:cobblestone_bricks_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_cobblestone_bricks_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:cobblestone_bricks_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_cobblestone_bricks_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:cobblestone_bricks_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_cobblestone_bricks_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:cobblestone_bricks_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_cobblestone_bricks_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:cobblestone_bricks_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_cobblestone_bricks_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:cobblestone_bricks_post"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_cobblestone_bricks_post"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:diorite_bricks"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_diorite_bricks"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:diorite_bricks_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_diorite_bricks_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:diorite_bricks_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_diorite_bricks_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:diorite_bricks_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_diorite_bricks_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:diorite_bricks_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_diorite_bricks_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:diorite_bricks_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_diorite_bricks_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:diorite_bricks_post"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_diorite_bricks_post"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:diorite_cobble_bricks"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_diorite_cobble_bricks"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:diorite_cobble_bricks_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_diorite_cobble_bricks_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:diorite_cobble_bricks_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_diorite_cobble_bricks_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:diorite_cobble_bricks_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_diorite_cobble_bricks_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:diorite_cobble_bricks_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_diorite_cobble_bricks_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:diorite_cobble_bricks_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_diorite_cobble_bricks_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:diorite_cobble_bricks_post"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_diorite_cobble_bricks_post"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:granite_bricks"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_granite_bricks"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:granite_bricks_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_granite_bricks_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:granite_bricks_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_granite_bricks_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:granite_bricks_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_granite_bricks_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:granite_bricks_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_granite_bricks_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:granite_bricks_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_granite_bricks_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:granite_bricks_post"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_granite_bricks_post"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:granite_cobble_bricks"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_granite_cobble_bricks"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:granite_cobble_bricks_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_granite_cobble_bricks_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:granite_cobble_bricks_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_granite_cobble_bricks_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:granite_cobble_bricks_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_granite_cobble_bricks_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:granite_cobble_bricks_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_granite_cobble_bricks_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:granite_cobble_bricks_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_granite_cobble_bricks_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:granite_cobble_bricks_post"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_granite_cobble_bricks_post"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:andesite_bricks"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_andesite_bricks"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:andesite_bricks_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_andesite_bricks_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:andesite_bricks_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_andesite_bricks_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:andesite_bricks_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_andesite_bricks_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:andesite_bricks_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_andesite_bricks_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:andesite_bricks_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_andesite_bricks_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:andesite_bricks_post"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_andesite_bricks_post"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:nether_bricks"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "minecraft:cracked_nether_bricks"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:nether_brick_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_nether_bricks_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:nether_brick_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_nether_bricks_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:nether_brick_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_nether_bricks_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:nether_brick_fence"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_nether_bricks_fence"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:nether_brick_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_nether_bricks_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:nether_brick_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_nether_bricks_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:deepslate_bricks"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "minecraft:cracked_deepslate_bricks"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:deepslate_brick_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_deepslate_bricks_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:deepslate_brick_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_deepslate_bricks_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:deepslate_brick_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_deepslate_bricks_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:deepslate_bricks_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_deepslate_bricks_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:deepslate_bricks_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_deepslate_bricks_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:deepslate_bricks_post"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_deepslate_bricks_post"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:deepslate_tiles"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "minecraft:cracked_deepslate_tiles"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:deepslate_tile_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_deepslate_tiles_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:deepslate_tile_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_deepslate_tiles_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:deepslate_tile_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_deepslate_tiles_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:deepslate_tiles_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_deepslate_tiles_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:deepslate_tiles_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_deepslate_tiles_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:deepslate_tiles_post"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_deepslate_tiles_post"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:polished_blackstone_bricks"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "minecraft:cracked_polished_blackstone_bricks"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:polished_blackstone_brick_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_polished_blackstone_brick_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:polished_blackstone_brick_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_polished_blackstone_brick_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:polished_blackstone_brick_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_polished_blackstone_brick_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:polished_blackstone_brick_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_polished_blackstone_brick_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:polished_blackstone_brick_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_polished_blackstone_brick_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:polished_blackstone_brick_post"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_polished_blackstone_brick_post"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:sandstone_bricks"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_sandstone_bricks"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:sandstone_bricks_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_sandstone_bricks_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:sandstone_bricks_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_sandstone_bricks_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:sandstone_bricks_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_sandstone_bricks_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:sandstone_bricks_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_sandstone_bricks_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:sandstone_bricks_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_sandstone_bricks_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:sandstone_bricks_post"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_sandstone_bricks_post"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:sandstone_cobble_bricks"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_sandstone_cobble_bricks"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:sandstone_cobble_bricks_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_sandstone_cobble_bricks_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:sandstone_cobble_bricks_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_sandstone_cobble_bricks_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:sandstone_cobble_bricks_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_sandstone_cobble_bricks_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:sandstone_cobble_bricks_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_sandstone_cobble_bricks_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:sandstone_cobble_bricks_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_sandstone_cobble_bricks_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:sandstone_cobble_bricks_post"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_sandstone_cobble_bricks_post"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:red_sandstone_bricks"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_red_sandstone_bricks"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:red_sandstone_bricks_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_red_sandstone_bricks_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:red_sandstone_bricks_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_red_sandstone_bricks_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:red_sandstone_bricks_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_red_sandstone_bricks_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:red_sandstone_bricks_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_red_sandstone_bricks_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:red_sandstone_bricks_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_red_sandstone_bricks_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:red_sandstone_bricks_post"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_red_sandstone_bricks_post"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:red_sandstone_cobble_bricks"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_red_sandstone_cobble_bricks"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:red_sandstone_cobble_bricks_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_red_sandstone_cobble_bricks_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:red_sandstone_cobble_bricks_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_red_sandstone_cobble_bricks_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:red_sandstone_cobble_bricks_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_red_sandstone_cobble_bricks_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:red_sandstone_cobble_bricks_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_red_sandstone_cobble_bricks_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:red_sandstone_cobble_bricks_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_red_sandstone_cobble_bricks_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:red_sandstone_cobble_bricks_post"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_red_sandstone_cobble_bricks_post"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:bricks"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_bricks"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:brick_stairs"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_bricks_stairs"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:brick_slab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_bricks_slab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "minecraft:brick_wall"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_bricks_wall"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:brick_verticalslab"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_bricks_verticalslab"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:brick_hopper"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_bricks_hopper"
+			  }
+			}
+		  },
+		  {
+			"if_true": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": "gufyblocks:brick_post"
+			},
+			"then": {
+			  "type": "minecraft:copy_properties",
+			  "source": {
+				"id": "gufyblocks:cracked_bricks_post"
+			  }
+			}
+		  }
+      ]
+    },
+    "consume_on_use": true,
+    "sound": "minecraft:item.firecharge.use",
+	"particle": "none"
+  }
+]

@@ -10,6 +10,7 @@ import com.mojang.serialization.MapCodec;
 import net.minecraft.client.core.registries.BuiltInClientRegistries;
 import net.minecraft.client.renderer.item.properties.conditional.ConditionalItemModelProperty;
 import net.minecraft.core.Holder;
+import net.minecraft.core.component.BlockTransformer;
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.particles.ParticleType;
@@ -33,6 +34,7 @@ import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
+import net.neoforged.neoforge.registries.datamaps.builtin.Transformable;
 import org.apache.commons.lang3.ArrayUtils;
 
 import java.util.ArrayList;
@@ -680,6 +682,12 @@ public class GufyRegistry
 
     public static final Supplier<MapCodec<GufyStoredBiome>> HAS_STORED_BIOME =
             CONDITIONAL_ITEM_MODELS.register("has_stored_biome", () -> GufyStoredBiome.MAP_CODEC);
+
+    public static final ResourceKey<BlockTransformer> FIRE_CHARGE =
+            ResourceKey.create(
+                    Registries.BLOCK_TRANSFORMER,
+                    Identifier.fromNamespaceAndPath(MODID, "fire_charge")
+            );
     //**************************************************************//
 
 

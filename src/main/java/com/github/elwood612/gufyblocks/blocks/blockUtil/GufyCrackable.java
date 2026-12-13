@@ -77,8 +77,8 @@ public interface GufyCrackable {
         builder.put(Blocks.NETHER_BRICK_SLAB, getGufyBlock("cracked_nether_bricks_slab"));
         builder.put(Blocks.NETHER_BRICK_WALL, getGufyBlock("cracked_nether_bricks_wall"));
         builder.put(Blocks.NETHER_BRICK_FENCE, getGufyBlock("cracked_nether_bricks_fence"));
-        builder.put(getGufyBlock("cracked_nether_bricks_verticalslab"), getGufyBlock("cracked_nether_bricks_verticalslab"));
-        builder.put(getGufyBlock("cracked_nether_bricks_hopper"), getGufyBlock("cracked_nether_bricks_hopper"));
+        builder.put(getGufyBlock("nether_bricks_verticalslab"), getGufyBlock("cracked_nether_bricks_verticalslab"));
+        builder.put(getGufyBlock("nether_bricks_hopper"), getGufyBlock("cracked_nether_bricks_hopper"));
         // DEEPSLATE BRICKS
         builder.put(Blocks.DEEPSLATE_BRICKS, Blocks.CRACKED_DEEPSLATE_BRICKS);
         builder.put(Blocks.DEEPSLATE_BRICK_STAIRS, getGufyBlock("cracked_deepslate_bricks_stairs"));
