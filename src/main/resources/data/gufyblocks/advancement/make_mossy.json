@@ -1,5 +1,5 @@
 {
-  "parent": "gufyblocks:root",
+  "parent": "gufyblocks:make_cracked",
   "criteria": {
     "make_mossy": {
       "trigger": "minecraft:impossible"

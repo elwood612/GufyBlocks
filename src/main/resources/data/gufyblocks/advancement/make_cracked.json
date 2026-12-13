@@ -1,5 +1,5 @@
 {
-  "parent": "gufyblocks:make_mossy",
+  "parent": "gufyblocks:root",
   "criteria": {
     "make_cracked": {
       "trigger": "minecraft:impossible"
@@ -10,7 +10,7 @@
       "translate": "advancements.gufyblocks.make_cracked_description"
     },
     "icon": {
-      "id": "gufyblocks:hammer"
+      "id": "minecraft:fire_charge"
     },
     "title": {
       "translate": "advancements.gufyblocks.make_cracked_title"

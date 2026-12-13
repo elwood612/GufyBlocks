@@ -1,5 +1,5 @@
 {
-  "parent": "gufyblocks:make_mossy",
+  "parent": "gufyblocks:make_cracked",
   "criteria": {
     "rotate_block": {
       "trigger": "minecraft:impossible"
@@ -10,7 +10,7 @@
       "translate": "advancements.gufyblocks.rotate_block_description"
     },
     "icon": {
-      "id": "gufyblocks:spruce_framed_white_terracotta_cross"
+      "id": "gufyblocks:wrench"
     },
     "title": {
       "translate": "advancements.gufyblocks.rotate_block_title"

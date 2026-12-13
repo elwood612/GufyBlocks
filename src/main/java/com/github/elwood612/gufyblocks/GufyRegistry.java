@@ -610,6 +610,39 @@ public class GufyRegistry
     public static final Holder<MobEffect> INSOMNIA = MOB_EFFECTS.register("gufy_insomnia",
             () -> new GufyInsomniaEffect(MobEffectCategory.HARMFUL, 0xBF1DBB));
 
+    public static final Supplier<DataComponentType<String>> OWNER = DATA_COMPONENT_TYPES.register("owner", () ->
+            DataComponentType.<String>builder()
+                    .persistent(Codec.STRING)
+                    .networkSynchronized(ByteBufCodecs.STRING_UTF8)
+                    .build()
+    );
+    public static final Supplier<DataComponentType<Identifier>> STORED_BIOME = DATA_COMPONENT_TYPES.register("stored_biome", () ->
+            DataComponentType.<Identifier>builder()
+                    .persistent(Identifier.CODEC)
+                    .networkSynchronized(Identifier.STREAM_CODEC)
+                    .build()
+    );
+    public static final Supplier<DataComponentType<GufyCompassData>> COMPASS_DATA = DATA_COMPONENT_TYPES.register("compass_data", () ->
+            DataComponentType.<GufyCompassData>builder()
+                    .persistent(GufyCompassData.CODEC)
+                    .build()
+    );
+
+    public static final Supplier<MapCodec<GufyOwnership>> HAS_OWNER =
+            CONDITIONAL_ITEM_MODELS.register("has_owner", () -> GufyOwnership.MAP_CODEC);
+
+    public static final Supplier<MapCodec<GufyStoredBiome>> HAS_STORED_BIOME =
+            CONDITIONAL_ITEM_MODELS.register("has_stored_biome", () -> GufyStoredBiome.MAP_CODEC);
+
+    public static final ResourceKey<BlockTransformer> FIRE_CHARGE = ResourceKey.create(
+            Registries.BLOCK_TRANSFORMER,
+            Identifier.fromNamespaceAndPath(MODID, "fire_charge")
+    );
+
+    public static final ResourceKey<BlockTransformer> MOSS_TRANSFORM = ResourceKey.create(
+            Registries.BLOCK_TRANSFORMER,
+            Identifier.fromNamespaceAndPath(MODID, "moss_transform")
+    );
     //**************************************************************//
 
 
@@ -659,35 +692,6 @@ public class GufyRegistry
                     })
                     .build()
     );
-    public static final Supplier<DataComponentType<String>> OWNER = DATA_COMPONENT_TYPES.register("owner", () ->
-            DataComponentType.<String>builder()
-                    .persistent(Codec.STRING)
-                    .networkSynchronized(ByteBufCodecs.STRING_UTF8)
-                    .build()
-    );
-    public static final Supplier<DataComponentType<Identifier>> STORED_BIOME = DATA_COMPONENT_TYPES.register("stored_biome", () ->
-            DataComponentType.<Identifier>builder()
-                    .persistent(Identifier.CODEC)
-                    .networkSynchronized(Identifier.STREAM_CODEC)
-                    .build()
-    );
-    public static final Supplier<DataComponentType<GufyCompassData>> COMPASS_DATA = DATA_COMPONENT_TYPES.register("compass_data", () ->
-            DataComponentType.<GufyCompassData>builder()
-                    .persistent(GufyCompassData.CODEC)
-                    .build()
-    );
-
-    public static final Supplier<MapCodec<GufyOwnership>> HAS_OWNER =
-            CONDITIONAL_ITEM_MODELS.register("has_owner", () -> GufyOwnership.MAP_CODEC);
-
-    public static final Supplier<MapCodec<GufyStoredBiome>> HAS_STORED_BIOME =
-            CONDITIONAL_ITEM_MODELS.register("has_stored_biome", () -> GufyStoredBiome.MAP_CODEC);
-
-    public static final ResourceKey<BlockTransformer> FIRE_CHARGE =
-            ResourceKey.create(
-                    Registries.BLOCK_TRANSFORMER,
-                    Identifier.fromNamespaceAndPath(MODID, "fire_charge")
-            );
     //**************************************************************//
 
 

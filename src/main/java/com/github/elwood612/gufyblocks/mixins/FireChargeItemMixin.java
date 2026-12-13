@@ -1,6 +1,7 @@
 package com.github.elwood612.gufyblocks.mixins;
 
 import com.github.elwood612.gufyblocks.GufyRegistry;
+import com.github.elwood612.gufyblocks.util.GufyUtil;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.component.BlockTransformer;
@@ -8,9 +9,11 @@ import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.util.ParticleUtils;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.FireChargeItem;
 import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.Level;
@@ -27,6 +30,7 @@ public abstract class FireChargeItemMixin {
         // Injects this at head of useOn method: if transformer FIRE_CHARGE returns a value, we exit here,
         // otherwise the vanilla method continues unimpeded
         Level mixinLevel = context.getLevel();
+        Player mixinPlayer = context.getPlayer();
         BlockPos mixinPos = context.getClickedPos();
         BlockState mixinState = mixinLevel.getBlockState(mixinPos);
 
@@ -40,6 +44,9 @@ public abstract class FireChargeItemMixin {
             if (mixinLevel.isClientSide()) {
                 ParticleUtils.spawnParticlesOnBlockFaces(mixinLevel, mixinPos, ParticleTypes.LAVA, UniformInt.of(2, 3));
                 ParticleUtils.spawnParticlesOnBlockFaces(mixinLevel, mixinPos, new BlockParticleOption(ParticleTypes.BLOCK, mixinState), UniformInt.of(3, 5));
+            }
+            if (mixinLevel instanceof ServerLevel serverLevel && mixinPlayer instanceof ServerPlayer serverPlayer) {
+                GufyUtil.awardAdvancement(serverLevel, serverPlayer, "make_cracked");
             }
             callback.setReturnValue(result);
         }
