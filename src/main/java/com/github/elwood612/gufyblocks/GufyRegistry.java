@@ -530,7 +530,7 @@ public class GufyRegistry
     public static final DeferredItem<Item> SPECTRAL_GEM = ITEMS.registerItem(
             "spectral_gem",
             GufySpectralGem::new,
-            () -> new Item.Properties().useCooldown(1f).rarity(Rarity.RARE).durability(64)
+            () -> new Item.Properties().useCooldown(1f).rarity(Rarity.RARE).durability(131)
     );
     public static final DeferredItem<Item> BIOME_SEED = ITEMS.registerItem(
             "biome_seed",
@@ -600,7 +600,7 @@ public class GufyRegistry
     public static final DeferredItem<Item> WRENCH = ITEMS.registerItem(
             "wrench",
             GufyWrench::new,
-            () -> new Item.Properties().durability(216)
+            () -> new Item.Properties().durability(238)
     );
 
     //**************************************************************//
