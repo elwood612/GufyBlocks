@@ -42,7 +42,7 @@ public class GufyWrench extends Item {
         BlockState blockstate = level.getBlockState(blockpos);
         Optional<BlockState> framedVersion = GufyUtil.getFramed(blockstate);
         Optional<BlockState> rotatedVersion = GufyUtil.getRotated(blockstate);
-        Optional<BlockState> newBlockState = null;
+        Optional<BlockState> relevantVersion = null;
         BlockSoundSet soundType = level.getBlockState(blockpos).getSounds(level, blockpos, player);
         SoundEvent blockBreak = soundType.breakSound().get().value();
 
@@ -57,11 +57,11 @@ public class GufyWrench extends Item {
             itemstack.hurtAndBreak(1, player, context.getHand().asEquipmentSlot());
 
             if (framedVersion.isPresent()) {
-                newBlockState = framedVersion;
+                relevantVersion = framedVersion;
                 GufyUtil.awardAdvancement(serverLevel, serverPlayer, "change_framed");
             }
             if (rotatedVersion.isPresent()) {
-                newBlockState = rotatedVersion;
+                relevantVersion = rotatedVersion;
                 GufyUtil.awardAdvancement(serverLevel, serverPlayer, "rotate_block");
                 for (int i = 0; i < 8; i++) {
                     final int tick = i;
@@ -72,8 +72,10 @@ public class GufyWrench extends Item {
                 }
             }
 
-            level.setBlock(blockpos, newBlockState.get(), 11);
-            level.gameEvent(GameEvent.BLOCK_CHANGE, blockpos, GameEvent.Context.of(player, newBlockState.get()));
+            BlockState newBlock = Block.updateFromNeighbourShapes(relevantVersion.get(), level, blockpos);
+
+            level.setBlock(blockpos, newBlock, Block.UPDATE_ALL_IMMEDIATE);
+            level.gameEvent(GameEvent.BLOCK_CHANGE, blockpos, GameEvent.Context.of(player, newBlock));
             level.playSound(null, blockpos, blockBreak, SoundSource.BLOCKS, 1.0F, level.getRandom().nextFloat() * 0.1F + 0.9F);
             level.playSound(null, blockpos, SoundEvents.SPYGLASS_USE, SoundSource.BLOCKS, 1.0F, 1f);
             level.levelEvent(player, 2001, blockpos, Block.BLOCK_STATE_REGISTRY.getId(blockstate));
