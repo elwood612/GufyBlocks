@@ -27,7 +27,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.*;
-import net.minecraft.world.level.block.piston.PistonBaseBlock;
+import net.minecraft.world.level.block.piston.PistonHeadBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
@@ -204,6 +204,7 @@ public class GufyUtil
         if (state.hasProperty(BlockStateProperties.EXTENDED) && state.getValue(BlockStateProperties.EXTENDED)) return Optional.empty();
         if (state.hasProperty(BlockStateProperties.POWERED) && state.getValue(BlockStateProperties.POWERED)) return Optional.empty();
         if (state.hasProperty(BlockStateProperties.OPEN)) return Optional.empty();
+        if (state.getBlock() instanceof PistonHeadBlock) return Optional.empty();
 
         if (!((state.getBlock() instanceof StairBlock)
             || (state.getBlock() instanceof RotatedPillarBlock)

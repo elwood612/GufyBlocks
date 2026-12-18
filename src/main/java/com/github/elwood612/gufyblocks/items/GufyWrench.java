@@ -59,6 +59,7 @@ public class GufyWrench extends Item {
             if (framedVersion.isPresent()) {
                 relevantVersion = framedVersion;
                 GufyUtil.awardAdvancement(serverLevel, serverPlayer, "change_framed");
+                level.playSound(null, blockpos, SoundEvents.VILLAGER_WORK_TOOLSMITH, SoundSource.BLOCKS, 0.4F, 1.5f);
             }
             if (rotatedVersion.isPresent()) {
                 relevantVersion = rotatedVersion;
@@ -70,6 +71,7 @@ public class GufyWrench extends Item {
                         spawnRotationParticles(serverLevel, Vec3.atCenterOf(blockpos), progress);
                     });
                 }
+                level.playSound(null, blockpos, SoundEvents.SPYGLASS_USE, SoundSource.BLOCKS, 1.0F, 1f);
             }
 
             BlockState newBlock = Block.updateFromNeighbourShapes(relevantVersion.get(), level, blockpos);
@@ -77,7 +79,6 @@ public class GufyWrench extends Item {
             level.setBlock(blockpos, newBlock, Block.UPDATE_ALL_IMMEDIATE);
             level.gameEvent(GameEvent.BLOCK_CHANGE, blockpos, GameEvent.Context.of(player, newBlock));
             level.playSound(null, blockpos, blockBreak, SoundSource.BLOCKS, 1.0F, level.getRandom().nextFloat() * 0.1F + 0.9F);
-            level.playSound(null, blockpos, SoundEvents.SPYGLASS_USE, SoundSource.BLOCKS, 1.0F, 1f);
             level.levelEvent(player, 2001, blockpos, Block.BLOCK_STATE_REGISTRY.getId(blockstate));
         }
 
